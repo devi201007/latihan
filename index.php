@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<?php include 'nav.php'; ?>
+
+<div style="padding-left:16px">
+  <h2>Responsive Topnav Example</h2>
+  <from method="post" action=""class="mb-4">
+  <table style="width:40%; border-collapse: collapse;" border="1">
+    <tr>
+      <td><input type="number" name="nim" required></td>
+    </tr>
+      <td>Nama</td>
+      <td>:</td>
+      <td><input type="text" name="nama" placeholder="Masukan Nama Anda" required></td>
+    </tr>
+    <tr>
+      <td>NIM</td>
+      <td>:</td>
+      <td><input type="number" name="nim" placeholder="Masukan NIM Anda" required></td>
+    </tr>
+    <tr>
+      <td><button type="submit" name="kirim">kirim</button>
+    </td>
+    </tr>
+  </table>
+</from>
+    <?php if (isset($_POST['kirim'])): ?>
+    <strong>NIM:</strong> <?php echo isset($_POST['nim']) ? $_POST['nim'] : ''; ?><br>
+    <strong>Nama:</strong> <?php echo isset($_POST['nama']) ? $_POST['nama'] : ''; ?><br>
+    <?php endif; ?>
+    </center>
+</div>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+</html>
